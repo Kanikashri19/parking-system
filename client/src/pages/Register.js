@@ -22,7 +22,7 @@ const Register = () => {
       // Convert slotNumber to number if it exists
       const dataToSend = { ...formData, slotNumber: slotNumber ? Number(slotNumber) : null };
       
-      await axios.post('http://localhost:5000/api/auth/register', dataToSend);
+      await axios.post('https://parking-system-mods.onrender.com/api/auth/register', dataToSend);
       
       alert('Registration Successful! Please Login.');
       navigate('/login');

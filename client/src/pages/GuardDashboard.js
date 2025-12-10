@@ -23,7 +23,7 @@ const GuardDashboard = () => {
   const updateSlot = async (slotNumber, newStatus) => {
     try {
       const token = localStorage.getItem('token');
-      await axios.post('http://localhost:5000/api/slots/update', 
+      await axios.post('https://parking-system-mods.onrender.com/api/slots/update', 
         { slotNumber, status: newStatus },
         { headers: { 'x-auth-token': token } }
       );

@@ -8,7 +8,7 @@ const VisitorView = () => {
   useEffect(() => {
     const fetchFreeSlots = async () => {
       try {
-        const res = await axios.get('http://localhost:5000/api/slots/free');
+        const res = await axios.get('https://parking-system-mods.onrender.com/api/slots/free');
         setFreeSlots(res.data);
       } catch (err) {
         console.error(err);

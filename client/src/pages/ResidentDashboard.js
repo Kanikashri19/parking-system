@@ -11,7 +11,7 @@ const ResidentDashboard = () => {
     setLoading(true);
     try {
       const token = localStorage.getItem('token');
-      const res = await axios.post('http://localhost:5000/api/slots/toggle', {}, {
+      const res = await axios.post('https://parking-system-mods.onrender.com/api/slots/toggle', {}, {
         headers: { 'x-auth-token': token }
       });
       setSlot(res.data.slot);
